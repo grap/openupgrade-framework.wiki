@@ -9,12 +9,12 @@ import odoorpc
 
 # User settings
 host_old = 'localhost'
-port_old = 8013
-db_admin_pw_old = 'odoo'
+port_old = 8069
+db_admin_pw_old = '******'
 host_new = 'localhost'
-port_new = 8014
-db_admin_pw_new = 'odoo'
-user_pw_old = user_pw_new = 'admin'
+port_new = 8079
+db_admin_pw_new = '******'
+user_pw_old = user_pw_new = '******'
 dbname_old = 'odoo_database_13'
 dbname_new = 'odoo_database_14'
 
@@ -23,7 +23,7 @@ dbname_new = 'odoo_database_14'
 modules = None
 
 # Set to True, if you want to drop and recreate databases.
-# If set to False, you should have created database before
+# If set to False, you should have created database before, with base installed.
 drop_create_old = False
 drop_create_new = False
 
